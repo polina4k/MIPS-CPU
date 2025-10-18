@@ -1,0 +1,7 @@
+Running: xsim.dir/MIPS_pipelined_behav/xsimk -simmode gui -wdb MIPS_pipelined_behav.wdb -simrunnum 0 -socket 35149
+Design successfully loaded
+Design Loading Memory Usage: 33280 KB (Peak: 33336 KB)
+Design Loading CPU Usage: 30 ms
+Simulation completed
+Simulation Memory Usage: 119116 KB (Peak: 172548 KB)
+Simulation CPU Usage: 30 ms
